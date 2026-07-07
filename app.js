@@ -64,7 +64,7 @@ function render() {
         <div class="actions" style="flex-direction:column;align-items:stretch">
           <a class="btn ghost" href="${link("http://127.0.0.1:8101/ai-chat.html", "https://hr.ms1001.com/ai-chat.html")}">AI 面试官</a>
           <a class="btn ghost" href="${link("http://127.0.0.1:8103/hub.html", "https://course.ms1001.com/hub.html")}">AI 制课</a>
-          <a class="btn ghost" href="${link("http://127.0.0.1:8032/", "https://ip.ms1001.com/")}">品牌案例库</a>
+          <a class="btn ghost" href="${link("http://127.0.0.1:8032/", "https://ip.ms1001.com/")}">全球品牌创新研究案例库</a>
           <a class="btn ghost" href="${link("http://127.0.0.1:8022/", "https://learning.ms1001.com/")}">自学网对话</a>
         </div>
       </article>
