@@ -1,0 +1,55 @@
+# Dependencies (industry standard: never commit — use lockfiles + CI install)
+node_modules/
+.pnp/
+.pnp.js
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# Logs & local runtime
+*.log
+logs/
+deploy/logs/
+.codex-run/
+*.pid
+replay_*.log
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Secrets
+*.pem
+*.key
+credentials.json
+set-ai-env.local.ps1
+github-token.local
+
+# Large / generated local data (keep samples in repo if small)
+uploads/
+data/*.db
+*.sqlite
+*.sqlite3
